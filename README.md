@@ -77,3 +77,12 @@ Developed as a personal portfolio project.
 - Recurring Transactions
 - Advanced Financial Analytics
 
+
+## 🔗 Project Links
+
+- 💻 **GitHub Repository:** [View Source Code](YOUR_GITHUB_REPOSITORY_URL)
+
+- 🌐 **Live Demo:** [Visit SpendWise](YOUR_LIVE_DEMO_URL)
+
+- 👨‍💻 **Developer:** Your Name : Nurandi Manoda 
+
