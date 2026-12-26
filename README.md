@@ -80,7 +80,7 @@ Developed as a personal portfolio project.
 
 ## 🔗 Project Links
 
-- 💻 **GitHub Repository:** [View Source Code](YOUR_GITHUB_REPOSITORY_URL)
+- 💻 **GitHub Repository:** [View Source Code](https://github.com/Nurandi596/Spend_Wise_-Personal-Finance-Management-System/blob/5a39eff59b16202532cbec1fd5aa73e24c95ce8d/README.md)
 
 - 🌐 **Live Demo:** [Visit SpendWise](YOUR_LIVE_DEMO_URL)
 
