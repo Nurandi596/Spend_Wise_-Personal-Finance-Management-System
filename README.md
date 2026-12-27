@@ -82,7 +82,7 @@ Developed as a personal portfolio project.
 
 - 💻 **GitHub Repository:** [View Source Code](https://github.com/Nurandi596/Spend_Wise_-Personal-Finance-Management-System/blob/5a39eff59b16202532cbec1fd5aa73e24c95ce8d/README.md)
 
-- 🌐 **Live Demo:** [Visit SpendWise](Y[OUR_LIVE_DEMO_URL](https://lnkd.in/p/g8QYjYbm))
+- 🌐 **Linkdin link [(https://lnkd.in/p/g8QYjYbm)](https://lnkd.in/p/g8QYjYbm)
 
 - 👨‍💻 **Developer:** Your Name : Nurandi Manoda 
 
